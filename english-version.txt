@@ -1,0 +1,25 @@
+None Shall Die — Game Info (English)
+=====================================
+
+Title:
+None Shall Die — Keep Every Runner Alive
+
+Category:
+Casual (Arcade · Action · Reflex · Endless Runner · Hard · 2D Stickman · Single-player · Browser · Free)
+
+TAGS:
+Casual, Arcade, Action, Reflex Game, Endless Runner, One-Button, Hard Game, Stickman, 2D, Single-player, High Score, Browser Game, HTML5, Free-to-Play, No Download, Desktop and Mobile, Mouse Controls, Touch Controls
+
+Short Description:
+None Shall Die is a stickman reflex arcade game with a cruel twist: you don't control one runner, you control all of them. Every lane sprints on its own and throws its own obstacles — tap a lane to make that runner jump, and keep the whole squad alive. One life, one squad, one stopwatch. Survival time is the score, down to the millisecond. Free in your browser, no download.
+
+How to Play:
+It sounds simple. It is not. A squad of stickman runners sprints across parallel lanes, each one running at the same speed and never stopping, never slowing down, never looking where it's going. Each lane spawns its own crates, barrels, spike blocks and ice blocks on its own rhythm. The only thing you can do is jump them — and a tap only lifts the lane you touched.
+
+So the real game happens in your eyes, not your thumbs. Your gaze keeps splitting between lanes, your taps start landing a beat early "just in case", and the run ends the moment any single runner clips a box. You don't get to see who failed first; the whole squad dies together in a burst of smoke and a rising soul. One life, one squad, one stopwatch.
+
+Survival time is the score, measured to the millisecond. Every mode keeps its own best time on your device, so the record to beat is always your own. Four difficulty tiers turn one game into four different kinds of pain: Classic runs two lanes (learn the timing, juggle two minds), Nightmare adds a third (your peripheral vision starts earning its keep), Hell runs four (every finger gets its own job), and Inferno runs five — pure controlled chaos, for people who think drumming is relaxing.
+
+Each lane is its own little world. Sunset prairie, burning desert, neon city night, ember volcano, crimson inferno and frozen glacier — each with layered mountain skylines, glowing suns and moons, drifting fireflies, snow and embers. A jump kicks up dust, a landing puffs, a death goes out in a smoke burst, and a new record rains confetti. The whole thing is dressed in layered parallax and living weather, so the run feels alive even when you're failing.
+
+Controls stay brutally simple: tap or click a lane and that runner jumps. Obstacles come from the right at their own rhythm — you have to read each lane separately, not the screen as one thing. The game runs in any modern browser on desktop and mobile, with responsive layout and a tutorial that teaches by doing. Audio is original synthesized, sharing works across nine platforms with a generated card carrying your nickname. Free, no install, no login. Tap a lane. Save that runner. Save all of them.

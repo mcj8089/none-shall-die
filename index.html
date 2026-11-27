@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover">
+  <title>None Shall Die — Keep Every Runner Alive | Free Browser Game</title>
+  <meta name="description" content="None Shall Die (一个都不能死): runners sprint on every lane and only you can make them jump. Tap the right lane at the right moment — one touch and a runner is gone. How long can you keep them all alive? Free to play in any browser.">
+  <meta name="theme-color" content="#0a0d1e">
+  <meta name="color-scheme" content="dark">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ccircle cx='16' cy='7' r='4' fill='%23ffd166'/%3E%3Cpath d='M16 11 L16 22 M16 14 L9 18 M16 14 L23 18 M16 22 L10 30 M16 22 L22 30' stroke='%23ffd166' stroke-width='2.6' stroke-linecap='round' fill='none'/%3E%3C/svg%3E">
+  <link rel="canonical" href="https://pipygames.com/games/none-shall-die/">
+
+  <!-- Open Graph / Twitter Card：社媒预览封面 -->
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="PipyGames">
+  <meta property="og:title" content="None Shall Die — Keep Every Runner Alive">
+  <meta property="og:description" content="Runners sprint on every lane; tap a lane to make that runner leap. One touch and a runner is gone. How long can you survive?">
+  <meta property="og:image" content="https://pipygames.com/games/none-shall-die/assets/images/og-cover.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="675">
+  <meta property="og:image:alt" content="Stickman runners leaping over crates across neon-lit lanes.">
+  <meta property="og:url" content="https://pipygames.com/games/none-shall-die/">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="None Shall Die — Keep Every Runner Alive">
+  <meta name="twitter:description" content="Runners sprint on every lane; tap a lane to make that runner leap. One touch and a runner is gone.">
+  <meta name="twitter:image" content="https://pipygames.com/games/none-shall-die/assets/images/og-cover.jpg">
+
+  <link rel="stylesheet" href="styles.css">
+
+  <!-- 公共 SDK 配置先于 SDK 本体；托管版加载失败（离线单文件）时由 src/sdk/pipy.js 回落到本地 sdk/pipysdk.js -->
+  <script src="./src/sdk/sdk.config.js"></script>
+  <script src="https://pipygames.com/sdk/pipysdk.min.js" data-app-id="none-shall-die" data-app-name="None Shall Die"></script>
+  <script>
+  // file:// 看门狗：ES Module 受 CORS 限制无法在 file 协议下运行，给出明确指引
+  (function () {
+    if (location.protocol === 'file:') {
+      window.addEventListener('DOMContentLoaded', function () {
+        setTimeout(function () {
+          if (!window.__nsdBooted) {
+            var s = document.getElementById('boot-splash');
+            if (s) {
+              var bar = s.querySelector('.boot-bar'); if (bar) bar.style.display = 'none';
+              var p = s.querySelector('.boot-host');
+              if (p) p.innerHTML = 'file:// direct open is not supported.<br>Please run 一键启动.bat (local server) or open the dist single-file version.';
+            }
+          }
+        }, 2500);
+      });
+    } else {
+      // 非本机/非白名单域名的兜底提示（正式域名锁由 SDK/域名校验模块处理）
+      setTimeout(function () {
+        if (!window.__nsdBooted) {
+          var p = document.querySelector('#boot-splash .boot-host');
+          if (p && !document.getElementById('domain-lock')) p.textContent = 'Loading is slow… check your network.';
+        }
+      }, 8000);
+    }
+  })();
+  </script>
+</head>
+<body>
+  <div id="app">
+    <canvas id="stage"></canvas>
+    <div id="ui-root"></div>
+
+    <!-- 模块加载完成前的品牌闪屏：风格化加载条（非静态进度条） -->
+    <div id="boot-splash">
+      <div class="boot-inner">
+        <svg class="boot-stickman" viewBox="0 0 64 64" aria-hidden="true">
+          <circle cx="32" cy="12" r="6.5" fill="#ffd166"/>
+          <g stroke="#ffd166" stroke-width="4.6" stroke-linecap="round" fill="none">
+            <path class="bs-torso" d="M32 19 L32 38"/>
+            <path class="bs-arm1" d="M32 24 L20 30"/>
+            <path class="bs-arm2" d="M32 24 L44 30"/>
+            <path class="bs-leg1" d="M32 38 L22 54"/>
+            <path class="bs-leg2" d="M32 38 L42 54"/>
+          </g>
+        </svg>
+        <h1 class="boot-title">NONE SHALL DIE</h1>
+        <div class="boot-bar"><span></span></div>
+        <p class="boot-host">pipygames.com</p>
+      </div>
+    </div>
+
+    <noscript><div class="noscript">None Shall Die needs JavaScript enabled.</div></noscript>
+  </div>
+
+  <script type="importmap">
+  {
+    "imports": {
+      "@config/": "./config/",
+      "@core/": "./src/core/",
+      "@art/": "./src/art/",
+      "@game/": "./src/game/",
+      "@ui/": "./src/ui/",
+      "@sdk/": "./src/sdk/"
+    }
+  }
+  </script>
+  <script type="module" src="./src/main.js"></script>
+</body>
+</html>
